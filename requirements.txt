@@ -4,3 +4,4 @@ flake8==7.0.0
 molecule==6.0.3
 molecule-plugins[vagrant]==23.5.0
 testinfra==6.0.0
+./ci_pkg
